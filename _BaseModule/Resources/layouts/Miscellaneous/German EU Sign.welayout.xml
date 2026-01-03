@@ -27,7 +27,7 @@
     </defaultStyle>
   </self>
   <children>
-    <self itemName="1st Line">
+    <self itemName="1. Line">
       <transform alignment="Left" arrayAxisOrder="XYZ">
         <offsetPosition x="0" y="0.12" z="0" />
         <offsetRotation x="-0" y="0" z="0" />
@@ -55,7 +55,7 @@
       </defaultStyle>
     </self>
     <children>
-      <self itemName="2nd Line">
+      <self itemName="2. Line">
         <transform alignment="Left" arrayAxisOrder="XYZ">
           <offsetPosition x="0" y="-0.09999999" z="0" />
           <offsetRotation x="-0" y="0" z="0" />
@@ -84,7 +84,7 @@
       </self>
     </children>
     <children>
-      <self itemName="3rd Line">
+      <self itemName="3. Line">
         <transform alignment="Left" arrayAxisOrder="XYZ">
           <offsetPosition x="0" y="-0.199999973" z="0" />
           <offsetRotation x="-0" y="0" z="0" />

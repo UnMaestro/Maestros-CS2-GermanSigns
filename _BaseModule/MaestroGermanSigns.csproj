@@ -18,7 +18,7 @@
   <PropertyGroup>
     <IsBelzontCommonsMod>false</IsBelzontCommonsMod>
     <ModId>120627</ModId>
-    <Version>1.2.1</Version>
+    <Version>1.2.2</Version>
     <GameVersion>1.*</GameVersion>
     <ThumbnailPath>Properties/Thumbnail.png</ThumbnailPath>
     <DisplayName>German Signs (WE-Module)</DisplayName>
@@ -34,14 +34,10 @@
   <ItemGroup>
     <ModTag Include="Code Mod" />
     <Screenshots Include="Screenshots/*.jpg" />
+    
     <Dependency Include="WriteEverywhere">
       <ModId>92908</ModId>
       <DisplayName>Write Everywhere</DisplayName>
-    </Dependency>
-    
-    <Dependency Include="HighwaySignStructures">
-      <ModId>127499</ModId>
-      <DisplayName>Highway Sign Structures</DisplayName>
     </Dependency>
   </ItemGroup>
   

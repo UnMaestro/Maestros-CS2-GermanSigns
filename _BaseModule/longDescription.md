@@ -1,5 +1,5 @@
 # German Signs WE-Module for Cities: Skylines II
-## v.1.2 The Bicycle Highway Update
+## v.1.2.2 The Bicycle Highway Update
 
 Hello or Hallo!  
 This is a **Write Everywhere module** that brings a collection of **German signs** into your game.  
@@ -20,6 +20,7 @@ This module focuses on realism and flexibility – almost every value (names, di
 	- **Bicycle Road Signs** 
 
 ### Next Content Update:
+- *Baustelle Deutschland* Update
 - *The Ruhr calls* Update (Shipway Signs)
 
 ---
@@ -49,7 +50,7 @@ This module focuses on realism and flexibility – almost every value (names, di
 5. Click on the Folder Icon(*Import/load...*)
 5. Click on `Import layout from xml at root...`
 6. Click on the puzzle-piece(*Templates from mods*)
-7. Click on `MaestroGermanSigns`
+7. Click on `"MaestroGermanSigns"`
 8. Choose the desired template and customize it.  
 
 ### Customize and Save Signs

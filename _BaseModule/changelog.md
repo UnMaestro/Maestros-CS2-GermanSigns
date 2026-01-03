@@ -1,6 +1,8 @@
-# THE BICYCLE HIGHWAY UPDATE (v.1.2.1)
+## v.1.2.2 Update
 ### Fixes
-- Compatibility for game update 1.5.2f1.
+- Fixed Backside not render Issue that came up with WE's Update that disabled "RenderBackface" the be on by default 
+	- ! **This applies ONLY for new imported layouts, already placed layouts will either have to be reimported or edited. The edit necessary would be 
+	to flip the backside 180°**!
 
 ### Changes
-- Resized some images, it may that some things looks smaller now, there you just need to downsize it with WE.
+- Improved some of the Layouts and their namings
