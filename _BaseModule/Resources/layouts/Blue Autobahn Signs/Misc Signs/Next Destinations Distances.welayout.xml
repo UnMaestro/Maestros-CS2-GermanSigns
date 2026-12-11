@@ -54,6 +54,7 @@
         <colorMask3>FFFFFF</colorMask3>
       </defaultStyle>
     </self>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <children>
     <self itemName="Autobahn Number">
@@ -83,6 +84,7 @@
         <colorMask3>FFFFFF</colorMask3>
       </defaultStyle>
     </self>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <children>
     <self itemName="1. Line">
@@ -129,6 +131,7 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000000</updateGroup>
     </children>
     <children>
       <self itemName="1. Distance">
@@ -158,6 +161,7 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000000</updateGroup>
     </children>
   </children>
   <children>
@@ -205,6 +209,7 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000000</updateGroup>
     </children>
     <children>
       <self itemName="2. Distance">
@@ -234,6 +239,7 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000000</updateGroup>
     </children>
   </children>
   <children>
@@ -281,6 +287,7 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000000</updateGroup>
     </children>
     <children>
       <self itemName="3. Distance">
@@ -310,6 +317,7 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000000</updateGroup>
     </children>
   </children>
   <children>
@@ -337,5 +345,7 @@
         <colorMask3>FFFFFF</colorMask3>
       </defaultStyle>
     </self>
+    <updateGroup>0x00000000</updateGroup>
   </children>
+  <updateGroup>0x00000000</updateGroup>
 </WELayout>

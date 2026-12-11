@@ -54,6 +54,7 @@
         <colorMask3>FFFFFF</colorMask3>
       </defaultStyle>
     </self>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <children>
     <self itemName="Destination 2">
@@ -139,6 +140,7 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000000</updateGroup>
       </children>
       <children>
         <self itemName="Icon3">
@@ -168,8 +170,11 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000000</updateGroup>
       </children>
+      <updateGroup>0x00000000</updateGroup>
     </children>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <children>
     <self itemName="Destination 3">
@@ -255,8 +260,11 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000000</updateGroup>
       </children>
+      <updateGroup>0x00000000</updateGroup>
     </children>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <children>
     <self itemName="Arrow">
@@ -286,6 +294,7 @@
         <colorMask3>FFFFFF</colorMask3>
       </defaultStyle>
     </self>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <children>
     <self itemName="Backside">
@@ -312,5 +321,7 @@
         <colorMask3>FFFFFF</colorMask3>
       </defaultStyle>
     </self>
+    <updateGroup>0x00000000</updateGroup>
   </children>
+  <updateGroup>0x00000000</updateGroup>
 </WELayout>

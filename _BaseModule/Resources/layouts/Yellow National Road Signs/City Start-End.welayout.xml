@@ -82,7 +82,9 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000000</updateGroup>
     </children>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <children>
     <self itemName="Backside">
@@ -140,7 +142,9 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000000</updateGroup>
     </children>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <children>
     <self itemName="Cube">
@@ -168,4 +172,5 @@
       </defaultStyle>
     </self>
   </children>
+  <updateGroup>0x00000000</updateGroup>
 </WELayout>

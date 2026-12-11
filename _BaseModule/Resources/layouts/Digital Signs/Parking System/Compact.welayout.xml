@@ -79,7 +79,9 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000000</updateGroup>
     </children>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <children>
     <self itemName="---2nd Sign---">
@@ -165,7 +167,9 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000000</updateGroup>
       </children>
+      <updateGroup>0x00000000</updateGroup>
     </children>
     <children>
       <self itemName="Arrow">
@@ -195,6 +199,7 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000000</updateGroup>
     </children>
     <children>
       <self itemName="Parkspace Background">
@@ -252,8 +257,11 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000000</updateGroup>
       </children>
+      <updateGroup>0x00000000</updateGroup>
     </children>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <children>
     <self itemName="---3th Sign---">
@@ -339,7 +347,9 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000000</updateGroup>
       </children>
+      <updateGroup>0x00000000</updateGroup>
     </children>
     <children>
       <self itemName="Arrow">
@@ -369,6 +379,7 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000000</updateGroup>
     </children>
     <children>
       <self itemName="Parkspace Background">
@@ -426,8 +437,11 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000000</updateGroup>
       </children>
+      <updateGroup>0x00000000</updateGroup>
     </children>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <children>
     <self itemName="---4th Sign---">
@@ -513,7 +527,9 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000000</updateGroup>
       </children>
+      <updateGroup>0x00000000</updateGroup>
     </children>
     <children>
       <self itemName="Arrow">
@@ -543,6 +559,7 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000000</updateGroup>
     </children>
     <children>
       <self itemName="Parkspace Background">
@@ -600,7 +617,10 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000000</updateGroup>
       </children>
+      <updateGroup>0x00000000</updateGroup>
     </children>
+    <updateGroup>0x00000000</updateGroup>
   </children>
 </WELayout>

@@ -107,7 +107,9 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000000</updateGroup>
       </children>
+      <updateGroup>0x00000000</updateGroup>
     </children>
     <children>
       <self itemName="Arrow">
@@ -137,6 +139,7 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000000</updateGroup>
     </children>
     <children>
       <self itemName="Parkspace Background">
@@ -194,7 +197,10 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000000</updateGroup>
       </children>
+      <updateGroup>0x00000000</updateGroup>
     </children>
+    <updateGroup>0x00000000</updateGroup>
   </children>
 </WELayout>
